@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.3s ease;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f0ed;
+    color: #2c2b2a;
+    padding: 1.5rem;
+    margin: 0;
+}
+
+body.light-theme {
+    background-color: #f2f0ed;
+    color: #2c2b2a;
+}
+
+body.light-theme .card {
+    background-color: #ffffff;
+    box-shadow: 0 12px 28px rgba(90, 60, 50, 0.08), 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid #d9d2cc;
+}
+
+body.light-theme .toggle-btn {
+    background-color: #efe8e2;
+    color: #4d2f2a;
+    border: 1px solid #b8a69c;
+    box-shadow: 0 2px 6px rgba(100, 60, 40, 0.06);
+}
+
+body.light-theme .toggle-btn:hover {
+    background-color: #e3d7ce;
+    border-color: #a18478;
+}
+
+body.light-theme .badge {
+    background-color: #e8e0d9;
+    color: #3f2e28;
+    border: 1px solid #cfc1b6;
+}
+
+body.light-theme .subhead {
+    border-bottom-color: #d5cbc2;
+}
+
+body.light-theme .status-message {
+    background: rgba(80, 50, 40, 0.04);
+}
+
+body.light-theme .icon-moon { display: none; }
+body.light-theme .icon-sun { display: inline-block; }
+
+body.dark-theme {
+    background-color: #1f1a1a;
+    color: #ece3dd;
+}
+
+body.dark-theme .card {
+    background-color: #2b2220;
+    box-shadow: 0 20px 36px rgba(0, 0, 0, 0.7);
+    border: 1px solid #4d3833;
+}
+
+body.dark-theme .toggle-btn {
+    background-color: #3d2b27;
+    color: #f0e3db;
+    border: 1px solid #6e4f47;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme .toggle-btn:hover {
+    background-color: #513a34;
+    border-color: #8f675c;
+}
+
+body.dark-theme .badge {
+    background-color: #342724;
+    color: #ded0c7;
+    border: 1px solid #59443d;
+}
+
+body.dark-theme .subhead {
+    border-bottom-color: #4d3833;
+}
+
+body.dark-theme .status-message {
+    background: rgba(255, 220, 200, 0.05);
+}
+
+body.dark-theme .icon-moon { display: inline-block; }
+body.dark-theme .icon-sun { display: none; }
+
+.card {
+    max-width: 540px;
+    width: 100%;
+    padding: 2.6rem 2.2rem;
+    border-radius: 2.2rem;
+    background-color: #ffffff;
+    backdrop-filter: blur(2px);
+    text-align: center;
+}
+
+h1 {
+    font-weight: 600;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.2rem;
+    color: inherit;
+}
+
+.subhead {
+    font-size: 1rem;
+    opacity: 0.8;
+    margin-bottom: 2rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px dashed #d5cbc2;
+    font-weight: 380;
+}
+
+.toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    padding: 0.85rem 2.2rem;
+    border-radius: 60px;
+    font-weight: 510;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #efe8e2;
+    border: 1px solid #b8a69c;
+    transition: all 0.2s;
+    margin-bottom: 1.8rem;
+    min-width: 200px;
+    color: #4d2f2a;
+}
+
+.toggle-btn:active {
+    transform: scale(0.95);
+}
+
+.toggle-btn svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.icon-sun,
+.icon-moon {
+    display: none;
+}
+
+body.light-theme .icon-sun { display: inline-block; }
+body.dark-theme .icon-moon { display: inline-block; }
+
+.badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem 0.9rem;
+    margin-top: 1.6rem;
+}
+
+.badge {
+    background-color: #e8e0d9;
+    padding: 0.4rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.85rem;
+    font-weight: 450;
+    letter-spacing: 0.01em;
+    border: 1px solid #cfc1b6;
+    color: #3f2e28;
+}
+
+.status-message {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    opacity: 0.85;
+    padding: 0.5rem 1rem;
+    border-radius: 40px;
+    display: inline-block;
+    background: rgba(80, 50, 40, 0.04);
+}
+
+.footer-note {
+    margin-top: 1.8rem;
+    font-size: 0.8rem;
+    opacity: 0.5;
+    letter-spacing: 0.4px;
+    font-weight: 350;
+}
+
+@media (max-width: 480px) {
+    .card { padding: 2rem 1.2rem; }
+    h1 { font-size: 1.7rem; }
+    .toggle-btn { padding: 0.7rem 1.5rem; font-size: 1rem; min-width: 150px; }
+}
